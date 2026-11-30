@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-11-29",
- "day_no": 26,
+ "day": "2026-11-30",
+ "day_no": 27,
  "episode": {
   "title": "Autonomous Drone Navigation",
   "level": "advanced",
-  "part": 1,
+  "part": 2,
   "parts": 3,
   "note": "Simulation first, using AirSim or Gazebo with PX4; obstacle avoidance from depth or reinforcement learning."
  },
  "script": {
   "episode_title": "Autonomous Drone Navigation",
-  "caption": "Autonomous Drone Navigation: part 1 of 3. Simulation first, using AirSim or Gazebo with PX4; obstacle avoidance from depth or reinforcement learning. Search \"autonomous drone navigation\" on GitHub for examples.",
+  "caption": "Autonomous Drone Navigation: part 2 of 3. Simulation first, using AirSim or Gazebo with PX4; obstacle avoidance from depth or reinforcement learning. Search \"autonomous drone navigation\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -22,8 +22,8 @@
   ],
   "clips": [
    {
-    "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Autonomous Drone Navigation."
+    "action": "She smiles and nods at the camera",
+    "line": "Welcome back. Today: Autonomous Drone Navigation."
    },
    {
     "action": "She gestures towards the floating cards beside her",
