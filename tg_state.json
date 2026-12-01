@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-11-30",
- "day_no": 27,
+ "day": "2026-12-01",
+ "day_no": 28,
  "episode": {
   "title": "Autonomous Drone Navigation",
   "level": "advanced",
-  "part": 2,
+  "part": 3,
   "parts": 3,
   "note": "Simulation first, using AirSim or Gazebo with PX4; obstacle avoidance from depth or reinforcement learning."
  },
  "script": {
   "episode_title": "Autonomous Drone Navigation",
-  "caption": "Autonomous Drone Navigation: part 2 of 3. Simulation first, using AirSim or Gazebo with PX4; obstacle avoidance from depth or reinforcement learning. Search \"autonomous drone navigation\" on GitHub for examples.",
+  "caption": "Autonomous Drone Navigation: part 3 of 3. Simulation first, using AirSim or Gazebo with PX4; obstacle avoidance from depth or reinforcement learning. Search \"autonomous drone navigation\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -27,7 +27,7 @@
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "Simulation first, using AirSim or Gazebo with PX4; obstacle avoidance from depth. Join me next time for the next part."
+    "line": "Simulation first, using AirSim or Gazebo with PX4; obstacle avoidance from depth. Want a mentor to build it with you? Registration link"
    }
   ],
   "claims_to_verify": [
