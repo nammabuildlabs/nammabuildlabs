@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-02",
- "day_no": 29,
+ "day": "2026-12-03",
+ "day_no": 30,
  "episode": {
-  "title": "Rainfall Prediction System",
+  "title": "Stock Price Prediction Using Linear Regression",
   "level": "beginner",
   "part": 1,
   "parts": 1,
-  "note": "Random forest on weather features; the weatherAUS Kaggle dataset or IMD data; classification of rain tomorrow or not."
+  "note": "Lagged price features from yfinance and a linear regression baseline; a learning exercise, not trading advice."
  },
  "script": {
-  "episode_title": "Rainfall Prediction System",
-  "caption": "Rainfall Prediction System: part 1 of 1. Random forest on weather features; the weatherAUS Kaggle dataset or IMD data; classification of rain tomorrow or not. Search \"rainfall prediction system\" on GitHub for examples.",
+  "episode_title": "Stock Price Prediction Using Linear Regression",
+  "caption": "Stock Price Prediction Using Linear Regression: part 1 of 1. Lagged price features from yfinance and a linear regression baseline; a learning exercise, not trading advice. Search \"stock price prediction using linear regression\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -23,11 +23,11 @@
   "clips": [
    {
     "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Rainfall Prediction System."
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Stock Price Prediction Using Linear Regression."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "Random forest on weather features; the weatherAUS Kaggle dataset or IMD data. Want a mentor to build it with you? Registration link"
+    "line": "Lagged price features from yfinance and a linear regression baseline; a learning. Want a mentor to build it with you? Registration link"
    }
   ],
   "claims_to_verify": [
