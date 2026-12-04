@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-03",
- "day_no": 30,
+ "day": "2026-12-04",
+ "day_no": 31,
  "episode": {
-  "title": "Stock Price Prediction Using Linear Regression",
-  "level": "beginner",
+  "title": "Plant Disease Detection Project",
+  "level": "intermediate",
   "part": 1,
-  "parts": 1,
-  "note": "Lagged price features from yfinance and a linear regression baseline; a learning exercise, not trading advice."
+  "parts": 2,
+  "note": "CNN with transfer learning on the PlantVillage dataset; note that real field photos generalise worse."
  },
  "script": {
-  "episode_title": "Stock Price Prediction Using Linear Regression",
-  "caption": "Stock Price Prediction Using Linear Regression: part 1 of 1. Lagged price features from yfinance and a linear regression baseline; a learning exercise, not trading advice. Search \"stock price prediction using linear regression\" on GitHub for examples.",
+  "episode_title": "Plant Disease Detection Project",
+  "caption": "Plant Disease Detection Project: part 1 of 2. CNN with transfer learning on the PlantVillage dataset; note that real field photos generalise worse. Search \"plant disease detection project\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -23,11 +23,11 @@
   "clips": [
    {
     "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Stock Price Prediction Using Linear Regression."
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Plant Disease Detection Project."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "Lagged price features from yfinance and a linear regression baseline; a learning. Want a mentor to build it with you? Registration link"
+    "line": "CNN with transfer learning on the PlantVillage dataset; note that real field. Join me next time for the next part."
    }
   ],
   "claims_to_verify": [
