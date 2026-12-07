@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-06",
- "day_no": 33,
+ "day": "2026-12-07",
+ "day_no": 34,
  "episode": {
   "title": "AI for Real-Time Speech Translation",
   "level": "advanced",
-  "part": 1,
+  "part": 2,
   "parts": 3,
   "note": "Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency trade-offs."
  },
  "script": {
   "episode_title": "AI for Real-Time Speech Translation",
-  "caption": "AI for Real-Time Speech Translation: part 1 of 3. Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency trade-offs. Search \"ai for real-time speech translation\" on GitHub for examples.",
+  "caption": "AI for Real-Time Speech Translation: part 2 of 3. Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency trade-offs. Search \"ai for real-time speech translation\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -22,8 +22,8 @@
   ],
   "clips": [
    {
-    "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: AI for Real-Time Speech Translation."
+    "action": "She smiles and nods at the camera",
+    "line": "Welcome back. Today: AI for Real-Time Speech Translation."
    },
    {
     "action": "She gestures towards the floating cards beside her",
