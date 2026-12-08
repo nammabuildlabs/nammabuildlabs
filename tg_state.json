@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-07",
- "day_no": 34,
+ "day": "2026-12-08",
+ "day_no": 35,
  "episode": {
   "title": "AI for Real-Time Speech Translation",
   "level": "advanced",
-  "part": 2,
+  "part": 3,
   "parts": 3,
   "note": "Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency trade-offs."
  },
  "script": {
   "episode_title": "AI for Real-Time Speech Translation",
-  "caption": "AI for Real-Time Speech Translation: part 2 of 3. Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency trade-offs. Search \"ai for real-time speech translation\" on GitHub for examples.",
+  "caption": "AI for Real-Time Speech Translation: part 3 of 3. Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency trade-offs. Search \"ai for real-time speech translation\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -27,7 +27,7 @@
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency. Join me next time for the next part."
+    "line": "Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency. Want a mentor to build it with you? Registration link"
    }
   ],
   "claims_to_verify": [
