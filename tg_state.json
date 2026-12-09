@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-08",
- "day_no": 35,
+ "day": "2026-12-09",
+ "day_no": 36,
  "episode": {
-  "title": "AI for Real-Time Speech Translation",
-  "level": "advanced",
-  "part": 3,
-  "parts": 3,
-  "note": "Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency trade-offs."
+  "title": "Movie Recommendation System",
+  "level": "beginner",
+  "part": 1,
+  "parts": 1,
+  "note": "Content-based filtering with TF-IDF and cosine similarity; MovieLens or TMDB data."
  },
  "script": {
-  "episode_title": "AI for Real-Time Speech Translation",
-  "caption": "AI for Real-Time Speech Translation: part 3 of 3. Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency trade-offs. Search \"ai for real-time speech translation\" on GitHub for examples.",
+  "episode_title": "Movie Recommendation System",
+  "caption": "Movie Recommendation System: part 1 of 1. Content-based filtering with TF-IDF and cosine similarity; MovieLens or TMDB data. Search \"movie recommendation system\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -22,12 +22,12 @@
   ],
   "clips": [
    {
-    "action": "She smiles and nods at the camera",
-    "line": "Welcome back. Today: AI for Real-Time Speech Translation."
+    "action": "She waves, smiles at the camera",
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Movie Recommendation System."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "Streaming speech recognition with Whisper, then machine translation and text-to-speech; the latency. Want a mentor to build it with you? Registration link"
+    "line": "Content-based filtering with TF-IDF and cosine similarity; MovieLens or TMDB data Want a mentor to build it with you? Registration link in"
    }
   ],
   "claims_to_verify": [
