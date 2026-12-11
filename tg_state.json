@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-10",
- "day_no": 37,
+ "day": "2026-12-11",
+ "day_no": 38,
  "episode": {
-  "title": "Face Detection with OpenCV",
-  "level": "beginner",
+  "title": "Brain Tumor Detection Using Deep Learning",
+  "level": "intermediate",
   "part": 1,
-  "parts": 1,
-  "note": "Haar cascades or the OpenCV DNN face detector; live webcam demo."
+  "parts": 2,
+  "note": "CNN or transfer learning on a public brain MRI dataset from Kaggle; Grad-CAM for explanations; not for clinical use."
  },
  "script": {
-  "episode_title": "Face Detection with OpenCV",
-  "caption": "Face Detection with OpenCV: part 1 of 1. Haar cascades or the OpenCV DNN face detector; live webcam demo. Search \"face detection with opencv\" on GitHub for examples.",
+  "episode_title": "Brain Tumor Detection Using Deep Learning",
+  "caption": "Brain Tumor Detection Using Deep Learning: part 1 of 2. CNN or transfer learning on a public brain MRI dataset from Kaggle; Grad-CAM for explanations; not for clinical use. Search \"brain tumor detection using deep learning\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -23,11 +23,11 @@
   "clips": [
    {
     "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Face Detection with OpenCV."
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Brain Tumor Detection Using Deep Learning."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "Haar cascades or the OpenCV DNN face detector; live webcam demo Want a mentor to build it with you? Registration link in"
+    "line": "CNN or transfer learning on a public brain MRI dataset from Kaggle. Join me next time for the next part."
    }
   ],
   "claims_to_verify": [
