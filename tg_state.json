@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-13",
- "day_no": 40,
+ "day": "2026-12-14",
+ "day_no": 41,
  "episode": {
   "title": "Deep Reinforcement Learning for Game Playing",
   "level": "advanced",
-  "part": 1,
+  "part": 2,
   "parts": 3,
   "note": "Gymnasium environments such as CartPole or Atari with Stable-Baselines3 PPO or DQN; read the reward curves."
  },
  "script": {
   "episode_title": "Deep Reinforcement Learning for Game Playing",
-  "caption": "Deep Reinforcement Learning for Game Playing: part 1 of 3. Gymnasium environments such as CartPole or Atari with Stable-Baselines3 PPO or DQN; read the reward curves. Search \"deep reinforcement learning for game playing\" on GitHub for examples.",
+  "caption": "Deep Reinforcement Learning for Game Playing: part 2 of 3. Gymnasium environments such as CartPole or Atari with Stable-Baselines3 PPO or DQN; read the reward curves. Search \"deep reinforcement learning for game playing\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -22,8 +22,8 @@
   ],
   "clips": [
    {
-    "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Deep Reinforcement Learning for Game Playing."
+    "action": "She smiles and nods at the camera",
+    "line": "Welcome back. Today: Deep Reinforcement Learning for Game Playing."
    },
    {
     "action": "She gestures towards the floating cards beside her",
