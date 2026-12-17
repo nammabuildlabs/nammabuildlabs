@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-16",
- "day_no": 43,
+ "day": "2026-12-17",
+ "day_no": 44,
  "episode": {
-  "title": "Age Detection Model",
+  "title": "Facial Emotion Recognition",
   "level": "beginner",
   "part": 1,
   "parts": 1,
-  "note": "Pretrained age classifier through OpenCV DNN, or a CNN trained on UTKFace; predict age ranges, not exact age."
+  "note": "CNN trained on the FER-2013 dataset with seven emotion classes; discuss accuracy limits and bias."
  },
  "script": {
-  "episode_title": "Age Detection Model",
-  "caption": "Age Detection Model: part 1 of 1. Pretrained age classifier through OpenCV DNN, or a CNN trained on UTKFace; predict age ranges, not exact age. Search \"age detection model\" on GitHub for examples.",
+  "episode_title": "Facial Emotion Recognition",
+  "caption": "Facial Emotion Recognition: part 1 of 1. CNN trained on the FER-2013 dataset with seven emotion classes; discuss accuracy limits and bias. Search \"facial emotion recognition\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -23,11 +23,11 @@
   "clips": [
    {
     "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Age Detection Model."
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Facial Emotion Recognition."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "Pretrained age classifier through OpenCV DNN, or a CNN trained on UTKFace. Want a mentor to build it with you? Registration link"
+    "line": "CNN trained on the FER-2013 dataset with seven emotion classes; discuss accuracy. Want a mentor to build it with you? Registration link"
    }
   ],
   "claims_to_verify": [
