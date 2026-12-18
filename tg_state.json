@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-17",
- "day_no": 44,
+ "day": "2026-12-18",
+ "day_no": 45,
  "episode": {
-  "title": "Facial Emotion Recognition",
-  "level": "beginner",
+  "title": "Stock Price Prediction Using LSTM and RNN",
+  "level": "intermediate",
   "part": 1,
-  "parts": 1,
-  "note": "CNN trained on the FER-2013 dataset with seven emotion classes; discuss accuracy limits and bias."
+  "parts": 2,
+  "note": "LSTM or GRU on sliding windows of yfinance prices, compared with a naive baseline; warn about overfitting; not advice."
  },
  "script": {
-  "episode_title": "Facial Emotion Recognition",
-  "caption": "Facial Emotion Recognition: part 1 of 1. CNN trained on the FER-2013 dataset with seven emotion classes; discuss accuracy limits and bias. Search \"facial emotion recognition\" on GitHub for examples.",
+  "episode_title": "Stock Price Prediction Using LSTM and RNN",
+  "caption": "Stock Price Prediction Using LSTM and RNN: part 1 of 2. LSTM or GRU on sliding windows of yfinance prices, compared with a naive baseline; warn about overfitting; not advice. Search \"stock price prediction using lstm and rnn\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -23,11 +23,11 @@
   "clips": [
    {
     "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Facial Emotion Recognition."
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Stock Price Prediction Using LSTM and RNN."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "CNN trained on the FER-2013 dataset with seven emotion classes; discuss accuracy. Want a mentor to build it with you? Registration link"
+    "line": "LSTM or GRU on sliding windows of yfinance prices, compared with a. Join me next time for the next part."
    }
   ],
   "claims_to_verify": [
