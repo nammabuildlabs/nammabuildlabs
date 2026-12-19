@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-18",
- "day_no": 45,
+ "day": "2026-12-19",
+ "day_no": 46,
  "episode": {
   "title": "Stock Price Prediction Using LSTM and RNN",
   "level": "intermediate",
-  "part": 1,
+  "part": 2,
   "parts": 2,
   "note": "LSTM or GRU on sliding windows of yfinance prices, compared with a naive baseline; warn about overfitting; not advice."
  },
  "script": {
   "episode_title": "Stock Price Prediction Using LSTM and RNN",
-  "caption": "Stock Price Prediction Using LSTM and RNN: part 1 of 2. LSTM or GRU on sliding windows of yfinance prices, compared with a naive baseline; warn about overfitting; not advice. Search \"stock price prediction using lstm and rnn\" on GitHub for examples.",
+  "caption": "Stock Price Prediction Using LSTM and RNN: part 2 of 2. LSTM or GRU on sliding windows of yfinance prices, compared with a naive baseline; warn about overfitting; not advice. Search \"stock price prediction using lstm and rnn\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -22,12 +22,12 @@
   ],
   "clips": [
    {
-    "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Stock Price Prediction Using LSTM and RNN."
+    "action": "She smiles and nods at the camera",
+    "line": "Welcome back. Today: Stock Price Prediction Using LSTM and RNN."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "LSTM or GRU on sliding windows of yfinance prices, compared with a. Join me next time for the next part."
+    "line": "LSTM or GRU on sliding windows of yfinance prices, compared with a. Want a mentor to build it with you? Registration link"
    }
   ],
   "claims_to_verify": [
