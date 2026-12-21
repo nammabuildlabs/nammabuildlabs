@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-20",
- "day_no": 47,
+ "day": "2026-12-21",
+ "day_no": 48,
  "episode": {
   "title": "Deep Q-Learning for Game Playing",
   "level": "advanced",
-  "part": 1,
+  "part": 2,
   "parts": 3,
   "note": "DQN from scratch in PyTorch with a replay buffer, target network and epsilon-greedy exploration, on CartPole."
  },
  "script": {
   "episode_title": "Deep Q-Learning for Game Playing",
-  "caption": "Deep Q-Learning for Game Playing: part 1 of 3. DQN from scratch in PyTorch with a replay buffer, target network and epsilon-greedy exploration, on CartPole. Search \"deep q-learning for game playing\" on GitHub for examples.",
+  "caption": "Deep Q-Learning for Game Playing: part 2 of 3. DQN from scratch in PyTorch with a replay buffer, target network and epsilon-greedy exploration, on CartPole. Search \"deep q-learning for game playing\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -22,8 +22,8 @@
   ],
   "clips": [
    {
-    "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Deep Q-Learning for Game Playing."
+    "action": "She smiles and nods at the camera",
+    "line": "Welcome back. Today: Deep Q-Learning for Game Playing."
    },
    {
     "action": "She gestures towards the floating cards beside her",
