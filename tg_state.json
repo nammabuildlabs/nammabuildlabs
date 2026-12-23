@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-22",
- "day_no": 49,
+ "day": "2026-12-23",
+ "day_no": 50,
  "episode": {
-  "title": "Deep Q-Learning for Game Playing",
-  "level": "advanced",
-  "part": 3,
-  "parts": 3,
-  "note": "DQN from scratch in PyTorch with a replay buffer, target network and epsilon-greedy exploration, on CartPole."
+  "title": "Hand Gesture Recognition Model",
+  "level": "beginner",
+  "part": 1,
+  "parts": 1,
+  "note": "MediaPipe Hands landmarks fed to a simple classifier; real-time webcam demo."
  },
  "script": {
-  "episode_title": "Deep Q-Learning for Game Playing",
-  "caption": "Deep Q-Learning for Game Playing: part 3 of 3. DQN from scratch in PyTorch with a replay buffer, target network and epsilon-greedy exploration, on CartPole. Search \"deep q-learning for game playing\" on GitHub for examples.",
+  "episode_title": "Hand Gesture Recognition Model",
+  "caption": "Hand Gesture Recognition Model: part 1 of 1. MediaPipe Hands landmarks fed to a simple classifier; real-time webcam demo. Search \"hand gesture recognition model\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -22,12 +22,12 @@
   ],
   "clips": [
    {
-    "action": "She smiles and nods at the camera",
-    "line": "Welcome back. Today: Deep Q-Learning for Game Playing."
+    "action": "She waves, smiles at the camera",
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Hand Gesture Recognition Model."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "DQN from scratch in PyTorch with a replay buffer, target network and. Want a mentor to build it with you? Registration link"
+    "line": "MediaPipe Hands landmarks fed to a simple classifier; real-time webcam demo Want a mentor to build it with you? Registration link in"
    }
   ],
   "claims_to_verify": [
