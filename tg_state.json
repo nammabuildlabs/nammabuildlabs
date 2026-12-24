@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-23",
- "day_no": 50,
+ "day": "2026-12-24",
+ "day_no": 51,
  "episode": {
-  "title": "Hand Gesture Recognition Model",
+  "title": "Speech Recognition System",
   "level": "beginner",
   "part": 1,
   "parts": 1,
-  "note": "MediaPipe Hands landmarks fed to a simple classifier; real-time webcam demo."
+  "note": "The SpeechRecognition library or the open-source Whisper model; microphone to text."
  },
  "script": {
-  "episode_title": "Hand Gesture Recognition Model",
-  "caption": "Hand Gesture Recognition Model: part 1 of 1. MediaPipe Hands landmarks fed to a simple classifier; real-time webcam demo. Search \"hand gesture recognition model\" on GitHub for examples.",
+  "episode_title": "Speech Recognition System",
+  "caption": "Speech Recognition System: part 1 of 1. The SpeechRecognition library or the open-source Whisper model; microphone to text. Search \"speech recognition system\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -23,11 +23,11 @@
   "clips": [
    {
     "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Hand Gesture Recognition Model."
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Speech Recognition System."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "MediaPipe Hands landmarks fed to a simple classifier; real-time webcam demo Want a mentor to build it with you? Registration link in"
+    "line": "The SpeechRecognition library or the open-source Whisper model; microphone to text Want a mentor to build it with you? Registration link in"
    }
   ],
   "claims_to_verify": [
