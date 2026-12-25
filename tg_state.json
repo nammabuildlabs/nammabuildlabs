@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-24",
- "day_no": 51,
+ "day": "2026-12-25",
+ "day_no": 52,
  "episode": {
-  "title": "Speech Recognition System",
-  "level": "beginner",
+  "title": "Fake Product Review Identification",
+  "level": "intermediate",
   "part": 1,
-  "parts": 1,
-  "note": "The SpeechRecognition library or the open-source Whisper model; microphone to text."
+  "parts": 2,
+  "note": "Text classification with TF-IDF plus reviewer behaviour features on Yelp or Amazon review data; BERT as an upgrade."
  },
  "script": {
-  "episode_title": "Speech Recognition System",
-  "caption": "Speech Recognition System: part 1 of 1. The SpeechRecognition library or the open-source Whisper model; microphone to text. Search \"speech recognition system\" on GitHub for examples.",
+  "episode_title": "Fake Product Review Identification",
+  "caption": "Fake Product Review Identification: part 1 of 2. Text classification with TF-IDF plus reviewer behaviour features on Yelp or Amazon review data; BERT as an upgrade. Search \"fake product review identification\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -23,11 +23,11 @@
   "clips": [
    {
     "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Speech Recognition System."
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Fake Product Review Identification."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "The SpeechRecognition library or the open-source Whisper model; microphone to text Want a mentor to build it with you? Registration link in"
+    "line": "Text classification with TF-IDF plus reviewer behaviour features on Yelp or Amazon. Join me next time for the next part."
    }
   ],
   "claims_to_verify": [
