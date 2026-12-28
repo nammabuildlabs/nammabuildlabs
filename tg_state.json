@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-27",
- "day_no": 54,
+ "day": "2026-12-28",
+ "day_no": 55,
  "episode": {
   "title": "Self-Driving Car Simulation",
   "level": "advanced",
-  "part": 1,
+  "part": 2,
   "parts": 3,
   "note": "CARLA or the Udacity simulator; behavioural cloning with a CNN for lane following."
  },
  "script": {
   "episode_title": "Self-Driving Car Simulation",
-  "caption": "Self-Driving Car Simulation: part 1 of 3. CARLA or the Udacity simulator; behavioural cloning with a CNN for lane following. Search \"self-driving car simulation\" on GitHub for examples.",
+  "caption": "Self-Driving Car Simulation: part 2 of 3. CARLA or the Udacity simulator; behavioural cloning with a CNN for lane following. Search \"self-driving car simulation\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -22,8 +22,8 @@
   ],
   "clips": [
    {
-    "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Self-Driving Car Simulation."
+    "action": "She smiles and nods at the camera",
+    "line": "Welcome back. Today: Self-Driving Car Simulation."
    },
    {
     "action": "She gestures towards the floating cards beside her",
