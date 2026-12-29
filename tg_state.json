@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-28",
- "day_no": 55,
+ "day": "2026-12-29",
+ "day_no": 56,
  "episode": {
   "title": "Self-Driving Car Simulation",
   "level": "advanced",
-  "part": 2,
+  "part": 3,
   "parts": 3,
   "note": "CARLA or the Udacity simulator; behavioural cloning with a CNN for lane following."
  },
  "script": {
   "episode_title": "Self-Driving Car Simulation",
-  "caption": "Self-Driving Car Simulation: part 2 of 3. CARLA or the Udacity simulator; behavioural cloning with a CNN for lane following. Search \"self-driving car simulation\" on GitHub for examples.",
+  "caption": "Self-Driving Car Simulation: part 3 of 3. CARLA or the Udacity simulator; behavioural cloning with a CNN for lane following. Search \"self-driving car simulation\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -27,7 +27,7 @@
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "CARLA or the Udacity simulator; behavioural cloning with a CNN for lane. Join me next time for the next part."
+    "line": "CARLA or the Udacity simulator; behavioural cloning with a CNN for lane. Want a mentor to build it with you? Registration link"
    }
   ],
   "claims_to_verify": [
