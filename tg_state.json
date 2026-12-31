@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-30",
- "day_no": 57,
+ "day": "2026-12-31",
+ "day_no": 58,
  "episode": {
-  "title": "Simple Linear Regression",
+  "title": "Voice Recognition System",
   "level": "beginner",
   "part": 1,
   "parts": 1,
-  "note": "Fit a line with scikit-learn and from scratch with gradient descent; plot residuals on a small housing dataset."
+  "note": "Speaker identification using MFCC features from librosa and an SVM classifier; collect voice data only with consent."
  },
  "script": {
-  "episode_title": "Simple Linear Regression",
-  "caption": "Simple Linear Regression: part 1 of 1. Fit a line with scikit-learn and from scratch with gradient descent; plot residuals on a small housing dataset. Search \"simple linear regression\" on GitHub for examples.",
+  "episode_title": "Voice Recognition System",
+  "caption": "Voice Recognition System: part 1 of 1. Speaker identification using MFCC features from librosa and an SVM classifier; collect voice data only with consent. Search \"voice recognition system\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -23,11 +23,11 @@
   "clips": [
    {
     "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Simple Linear Regression."
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Voice Recognition System."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "Fit a line with scikit-learn and from scratch with gradient descent; plot. Want a mentor to build it with you? Registration link"
+    "line": "Speaker identification using MFCC features from librosa and an SVM classifier; collect. Want a mentor to build it with you? Registration link"
    }
   ],
   "claims_to_verify": [
