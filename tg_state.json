@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2026-12-31",
- "day_no": 58,
+ "day": "2027-01-01",
+ "day_no": 59,
  "episode": {
-  "title": "Voice Recognition System",
-  "level": "beginner",
+  "title": "Instagram Spam Detection",
+  "level": "intermediate",
   "part": 1,
-  "parts": 1,
-  "note": "Speaker identification using MFCC features from librosa and an SVM classifier; collect voice data only with consent."
+  "parts": 2,
+  "note": "Classify fake accounts from profile features such as followers, posts and bio length using random forest or XGBoost on a public fake-profile dataset; do not scrape against platform terms."
  },
  "script": {
-  "episode_title": "Voice Recognition System",
-  "caption": "Voice Recognition System: part 1 of 1. Speaker identification using MFCC features from librosa and an SVM classifier; collect voice data only with consent. Search \"voice recognition system\" on GitHub for examples.",
+  "episode_title": "Instagram Spam Detection",
+  "caption": "Instagram Spam Detection: part 1 of 2. Classify fake accounts from profile features such as followers, posts and bio length using random forest or XGBoost on a public fake-profile dataset; do not scrape against platform terms. Search \"instagram spam detection\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -23,11 +23,11 @@
   "clips": [
    {
     "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Voice Recognition System."
+    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Instagram Spam Detection."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "Speaker identification using MFCC features from librosa and an SVM classifier; collect. Want a mentor to build it with you? Registration link"
+    "line": "Classify fake accounts from profile features such as followers, posts and bio. Join me next time for the next part."
    }
   ],
   "claims_to_verify": [
