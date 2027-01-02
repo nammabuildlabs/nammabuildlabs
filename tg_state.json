@@ -1,18 +1,18 @@
 {
  "offset": 145531775,
  "status": "waiting_clips",
- "day": "2027-01-01",
- "day_no": 59,
+ "day": "2027-01-02",
+ "day_no": 60,
  "episode": {
   "title": "Instagram Spam Detection",
   "level": "intermediate",
-  "part": 1,
+  "part": 2,
   "parts": 2,
   "note": "Classify fake accounts from profile features such as followers, posts and bio length using random forest or XGBoost on a public fake-profile dataset; do not scrape against platform terms."
  },
  "script": {
   "episode_title": "Instagram Spam Detection",
-  "caption": "Instagram Spam Detection: part 1 of 2. Classify fake accounts from profile features such as followers, posts and bio length using random forest or XGBoost on a public fake-profile dataset; do not scrape against platform terms. Search \"instagram spam detection\" on GitHub for examples.",
+  "caption": "Instagram Spam Detection: part 2 of 2. Classify fake accounts from profile features such as followers, posts and bio length using random forest or XGBoost on a public fake-profile dataset; do not scrape against platform terms. Search \"instagram spam detection\" on GitHub for examples.",
   "hashtags": [
    "finalyearproject",
    "engineeringstudents",
@@ -22,12 +22,12 @@
   ],
   "clips": [
    {
-    "action": "She waves, smiles at the camera",
-    "line": "Hi, I am Nammi, virtual host of NammaBuildLabs. Today: Instagram Spam Detection."
+    "action": "She smiles and nods at the camera",
+    "line": "Welcome back. Today: Instagram Spam Detection."
    },
    {
     "action": "She gestures towards the floating cards beside her",
-    "line": "Classify fake accounts from profile features such as followers, posts and bio. Join me next time for the next part."
+    "line": "Classify fake accounts from profile features such as followers, posts and bio. Want a mentor to build it with you? Registration link"
    }
   ],
   "claims_to_verify": [
